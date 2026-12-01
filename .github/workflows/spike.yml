@@ -1,0 +1,13 @@
+name: CIQ Phase 0 spike
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  fail-on-purpose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deliberate failure (synthetic fixture)
+        run: |
+          echo "CIQ synthetic failure fixture - no secrets"
+          exit 7
